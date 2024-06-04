@@ -6,7 +6,7 @@ V-collaboration-AI(以下VCA)を利用開始する前に、以下のものを準
 ・[VoiceVox](https://voicevox.hiroshiba.jp/)<br>
 # 起動<br>
 VCAをBoothからダウンロードしてください。<br>
-ダウンロードしたzipを解凍すると、中に「**ChatGPT_Unity.exe**」があるので、ダブルクリックして起動します。<br>
+ダウンロードしたzipを解凍すると、中に「**VcollaborationAI.exe**」があるので、ダブルクリックして起動します。<br>
 <br>
 初回起動時、下記画面に遷移するので、OpenAIのAPIキーをコピーし、「**OK**」をクリックしてください<br>
 <img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/e1f01628-aacd-4584-9d30-63c6d1c88c85" height="300"><br>

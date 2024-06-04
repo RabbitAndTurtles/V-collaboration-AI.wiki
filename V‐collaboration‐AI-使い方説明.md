@@ -43,6 +43,12 @@ VCAをBoothからダウンロードしてください。<br>
 <img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/6de09ad1-14d8-4992-8813-0313200e587a" height="300"><br>
 <br>
 <br>
+# 会話履歴の表示機能<br>
+ソフトウェアのトップ画面左上、**設定ボタン横のチャット吹き出しマークのボタン**を押すと、過去の会話履歴を確認できます。<br>
+会話履歴は、個別に削除が可能です。<br>
+<img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/bd626106-6e98-4da6-a8b3-ce47efc77936" height="300"><br>
+<br>
+<br>
 # 画像キャプチャ機能<br>
 あらかじめ選択しておいた画面の画像をキャプチャし、チャットで画像を送信することが可能です。<br>
 設定画面の各種機能タブに行き、「**画像キャプチャ機能の使用**」にチェックを入れます。<br>

@@ -1,3 +1,11 @@
+# 目次<br>
+V-collaboration-AI(以下VCA)を利用開始する前に、以下のものを準備してください<br>
+
+・VRMモデル<br>
+・[OpenAI APIキー](https://platform.openai.com/api-keys)<br>
+・[VoiceVox](https://voicevox.hiroshiba.jp/)<br>
+<br>
+<br>
 # 事前準備<br>
 V-collaboration-AI(以下VCA)を利用開始する前に、以下のものを準備してください<br>
 

@@ -59,9 +59,11 @@ VCAをBoothからダウンロードしてください。<br>
 その下の**プルダウンから、キャプチャ対象の画面を選択**すると、画像のようにキャプチャ中の画面のプレビューが表示されます。<br>
 <br>
 (プレビューが表示されない場合、一回タブを切り替えてキャプチャ対象の画面をアクティブ状態にしてみてください)<br>
-<img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/6de09ad1-14d8-4992-8813-0313200e587a" height="300"><br>
+<img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/a265aa63-387d-413d-abc4-c884ac569121" height="300"><br>
+<br>
 設定画面を閉じ、**画像キャプチャキー(デフォルトではF9)を押す**と画像がキャプチャされます。<br>
 キャプチャされた画像は会話履歴タブで確認することが可能です。<br>
+<img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/6de09ad1-14d8-4992-8813-0313200e587a" height="300"><br>
 <br>
 また、キャプチャしただけではチャットは送信されないので、別途チャットを送り画像を送信してあげる必要があります。
 <img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/0b6ab118-6a4e-4a85-bc85-199da6437bdb" height="300"><br>

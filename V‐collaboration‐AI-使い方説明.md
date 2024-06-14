@@ -19,7 +19,7 @@ V-collaboration-AI(以下VCA)を利用開始する前に、以下のものを準
 ・[Windows音声認識の設定](https://github.com/RabbitAndTurtles/V-collaboration-AI/wiki/Windows-%E9%9F%B3%E5%A3%B0%E8%AA%8D%E8%AD%98%E3%81%AE%E8%A8%AD%E5%AE%9A)<br>
 <br>
 # 起動<br>
-VCAをBoothからダウンロードしてください。<br>
+アプリを[Booth](https://booth.pm/ja/items/5828229)からダウンロードしてください。<br>
 ダウンロードしたzipを解凍すると、中に「**VcollaborationAI.exe**」があるので、ダブルクリックして起動します。<br><br>
 <img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/4a679398-bd10-4ddc-9a1d-4645372db05d" height="200"><br>
 <br>

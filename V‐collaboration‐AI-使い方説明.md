@@ -1,4 +1,5 @@
-<img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/13ed8d4e-eb28-4bb4-bc09-9b34b43ff038" height="200">
+<img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/121aaaac-30a1-4f35-9571-eda74b91fbe1" height="200">
+
 
 # 目次<br>
 ・[使い方説明　メインページ](https://github.com/RabbitAndTurtles/V-collaboration-AI/wiki/V%E2%80%90collaboration%E2%80%90AI-%E4%BD%BF%E3%81%84%E6%96%B9%E8%AA%AC%E6%98%8E)<br>

@@ -18,6 +18,7 @@
 **③音声認識タブへ移動します**<br>
 **④オンライン音声認識を「オン」にします**<br><br>
 <img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/b768258d-d952-4a60-9923-c3aafe953d38" height="300"><br>
+<br>
 # Windows11の場合<br>
 **①Windowsの設定画面を開きます**<br>
 **②「プライバシーの設定」画面に移動します**<br>

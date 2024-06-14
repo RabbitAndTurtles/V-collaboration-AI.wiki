@@ -3,7 +3,7 @@
 ・[Windows音声認識の設定](https://github.com/RabbitAndTurtles/V-collaboration-AI/wiki/Windows-%E9%9F%B3%E5%A3%B0%E8%AA%8D%E8%AD%98%E3%81%AE%E8%A8%AD%E5%AE%9A)<br>
 <br>
 # 事前準備<br>
-使用したいマイクを**既定のデバイス**に設定します<br>
+使用したいマイクを既定のデバイスに設定します<br>
 <br>
 **①Windowsの設定画面を開きます(スタートメニューで「設定」と検索すると開けます)**<br>
 **②「サウンド」と検索し、サウンドの設定画面へ移動します**<br>

@@ -11,10 +11,13 @@
 <br>
 # 事前準備<br>
 V-collaboration-AI(以下VCA)を利用開始する前に、以下のものを準備してください<br>
-
 ・VRMモデル<br>
 ・[OpenAI APIキー](https://platform.openai.com/api-keys)<br>
-・[VoiceVox](https://voicevox.hiroshiba.jp/)<br><br>
+・[VoiceVox](https://voicevox.hiroshiba.jp/)<br>
+<br>
+また、下記音声認識の使用設定を事前に実施する必要があります。<br>
+・[Windows音声認識の設定](https://github.com/RabbitAndTurtles/V-collaboration-AI/wiki/Windows-%E9%9F%B3%E5%A3%B0%E8%AA%8D%E8%AD%98%E3%81%AE%E8%A8%AD%E5%AE%9A)<br>
+<br>
 # 起動<br>
 VCAをBoothからダウンロードしてください。<br>
 ダウンロードしたzipを解凍すると、中に「**VcollaborationAI.exe**」があるので、ダブルクリックして起動します。<br><br>

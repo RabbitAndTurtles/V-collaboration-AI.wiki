@@ -35,9 +35,3 @@ VCAをBoothからダウンロードしてください。<br>
 <br>
 キャラクターから返答が返ってこない場合、APIキーが正しいかどうかご確認ください。<br>
 また、併せてOpenAIのサービス状況もご確認ください。
-<br>
-<br>
-# 会話履歴の表示機能<br>
-ソフトウェアのトップ画面左上、**設定ボタン横のチャット吹き出しマークのボタン**を押すと、過去の会話履歴を確認できます。<br>
-会話履歴は、個別に削除が可能です。<br>
-<img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/bd626106-6e98-4da6-a8b3-ce47efc77936" height="300"><br>

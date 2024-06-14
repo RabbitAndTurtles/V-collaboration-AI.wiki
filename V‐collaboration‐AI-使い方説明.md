@@ -10,14 +10,14 @@ V-collaboration-AI(以下VCA)を利用開始する前に、以下のものを準
 
 ・VRMモデル<br>
 ・[OpenAI APIキー](https://platform.openai.com/api-keys)<br>
-・[VoiceVox](https://voicevox.hiroshiba.jp/)<br>
+・[VoiceVox](https://voicevox.hiroshiba.jp/)<br><br>
 # 起動<br>
 VCAをBoothからダウンロードしてください。<br>
-ダウンロードしたzipを解凍すると、中に「**VcollaborationAI.exe**」があるので、ダブルクリックして起動します。<br>
+ダウンロードしたzipを解凍すると、中に「**VcollaborationAI.exe**」があるので、ダブルクリックして起動します。<br><br>
 <img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/4a679398-bd10-4ddc-9a1d-4645372db05d" height="200"><br>
 <br>
-初回起動時、下記画面に遷移するので、OpenAIのAPIキーをコピーし、「**OK**」をクリックしてください<br>
-<img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/e1f01628-aacd-4584-9d30-63c6d1c88c85" height="300"><br>
+初回起動時、下記画面に遷移するので、OpenAIのAPIキーをコピーし、「**OK**」をクリックしてください<br><br>
+<img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/e1f01628-aacd-4584-9d30-63c6d1c88c85" height="300"><br><br>
 # 基本的な使い方<br>
 ①画面左下に「**〇〇を押して認識開始**」書いてあるので、**〇〇(デフォルトだと左ctrl)のキーを押します**。<br>
 ②音声入力モードに入るので、マイクに向かって話します。<br>
@@ -25,12 +25,19 @@ VCAをBoothからダウンロードしてください。<br>
 ④しばらく待つと、キャラクターが喋ってくれます。(この時VoiceVoxを起動しているとVoiceVoxで喋ってくれます。)<br>
 ⑤**一度音声を送信すると音声認識が自動終了する**ので、もう一回喋りたい場合には再度①から繰り返しましょう！<br>
 
-(音声認識中にアクティブなタブを切り替えると、音声認識が強制終了してしまうのでご注意ください)<br>
+(音声認識中にアクティブなタブを切り替えると、音声認識が強制終了してしまうのでご注意ください)<br><br>
 <img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/dc2ad852-a44d-4818-b06d-e826c0fc3ef9" height="300"><br>
+<br>
+<br>
+# 動かない場合<br>
+音声認識が認識しない場合、下記ページのプライバシー設定の確認をお願いします。<br>
+キャラクターから返答が返ってこない場合、APIキーが正しいかどうかご確認ください。<br>
+また、併せてOpenAIのサービス状況もご確認ください。
+<br>
 <br>
 # VRMモデルのロード<br>
 **左上の「Settings」**ボタンを押すと設定画面が開きます。<br>
-設定画面の「**VRMモデルを選択**」を押下して、エクスプローラーからVRMモデルを選択できます。<br>
+設定画面の「**VRMモデルを選択**」を押下して、エクスプローラーからVRMモデルを選択できます。<br><br>
 <img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/6de09ad1-14d8-4992-8813-0313200e587a" height="300"><br>
 <br>
 # キャラクター設定変更<br>

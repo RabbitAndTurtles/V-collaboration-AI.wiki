@@ -34,4 +34,4 @@ VCAをBoothからダウンロードしてください。<br>
 ・[Windows音声認識の設定](https://github.com/RabbitAndTurtles/V-collaboration-AI/wiki/Windows-%E9%9F%B3%E5%A3%B0%E8%AA%8D%E8%AD%98%E3%81%AE%E8%A8%AD%E5%AE%9A)<br>
 <br>
 キャラクターから返答が返ってこない場合、APIキーが正しいかどうかご確認ください。<br>
-また、併せてOpenAIのサービス状況もご確認ください。
+また、併せてOpenAIのサービス状況もご確認ください。<br><br>

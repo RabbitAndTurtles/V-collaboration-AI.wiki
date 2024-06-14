@@ -35,7 +35,6 @@ VCAをBoothからダウンロードしてください。<br>
 (音声認識中にアクティブなタブを切り替えると、音声認識が強制終了してしまうのでご注意ください)<br><br>
 <img src="https://github.com/RabbitAndTurtles/V-collaboration-AI/assets/52926422/dc2ad852-a44d-4818-b06d-e826c0fc3ef9" height="300"><br>
 <br>
-<br>
 # 動かない場合<br>
 音声認識が認識しない場合、下記ページのプライバシー設定の確認をお願いします。<br>
 ・[Windows音声認識の設定](https://github.com/RabbitAndTurtles/V-collaboration-AI/wiki/Windows-%E9%9F%B3%E5%A3%B0%E8%AA%8D%E8%AD%98%E3%81%AE%E8%A8%AD%E5%AE%9A)<br>
